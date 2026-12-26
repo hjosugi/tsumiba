@@ -199,7 +199,11 @@ jobs:
         shell: bash
         run: |
           version="${{ needs.verify.outputs.version }}"
+          # A tag with a suffix (v1.2.3-alpha.1) must not become the latest release.
+          flags=()
+          case "${GITHUB_REF_NAME}" in *-*) flags+=(--prerelease --latest=false) ;; esac
           gh release create "${GITHUB_REF_NAME}" \
+            "${flags[@]}" \
             --repo "${GITHUB_REPOSITORY}" \
             --title "tsumiba ${version}" \
             --notes-file artifacts/notes.md \

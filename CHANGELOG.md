@@ -4,6 +4,16 @@ All notable changes to tsumiba are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project follows
 [Semantic Versioning](https://semver.org/).
 
+## [0.1.1-alpha.1] - 2026-12-26
+
+### Changed
+
+- Refresh locked Rust dependencies, including a patched `cookie` release.
+
+### Fixed
+
+- Trash entries that are exactly the maximum age old are now purged.
+
 ## [0.1.0] - 2026-10-17
 
 The first release.

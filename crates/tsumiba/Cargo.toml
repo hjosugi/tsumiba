@@ -43,7 +43,7 @@ sys-locale = "0.3.2"
 tiny_http = "0.12.0"
 toml = "1.1.8"
 tray-icon = { version = "0.26.1", default-features = false, features = ["ksni"] }
-tsumiba-core = { version = "0.1.0", path = "../tsumiba-core" }
+tsumiba-core = { version = "0.1.1-alpha.1", path = "../tsumiba-core" }
 ttf-parser = "0.25.1"
 ureq = { version = "3.4.2", default-features = false, features = ["json"] }
 
